@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-lisieux-black: #1A1A1A;
+  --color-lisieux-gold: #D4AF37;
+  --font-serif: "Cinzel", serif;
+  --font-sans: "Inter", sans-serif;
+  --tracking-ultra-wide: 0.4em;
+}
+
+@layer base {
+  body {
+    @apply bg-lisieux-black text-white antialiased overflow-x-hidden;
+  }
+  .cursor-none { cursor: none; }
+}
+
+html.lenis { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /
+}
